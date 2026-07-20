@@ -1,0 +1,330 @@
+/* START CONTENT */
+#MSCodesFixer > tbody > tr > td > table {
+    table-layout: fixed;
+    margin: 0 auto !important;
+    /* border: 1px dashed black; */
+}
+
+/* Parte - 1/Perfil de _L_DULFO___ */
+/* BEGIN LEFT SIDE TOP */
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(1) {
+    display: block !important;
+    width: 840px !important;
+    padding: 0px 5px 0px 5px !important;
+    box-sizing: border-box;
+}
+
+/* Ajustes da tabela do Perfil */
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(1) > div:nth-child(2) > table {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 800px !important;
+    height: auto;
+    margin: 20px auto !important;
+    padding: 10px;
+}
+
+/* Ajustes da Célula 1 */
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(1) > div:nth-child(2) > table > tbody > tr > td:nth-child(1) {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 760px !important;
+    height: auto !important;
+    margin: 30px auto !important;
+    padding: 20px !important;
+    border: 1px solid #fff !important;
+    box-shadow: 5px 5px blue, 10px 10px #efff00, 15px 15px green !important;
+    border-radius: 4px !important;
+    box-sizing: border-box;
+}
+
+/* Ajustes do Título */
+#ctl00_oCPH1_lblPointTitle {
+    display: inline-block; 
+    counter-increment: nome-contador;
+    animation: fadeInScale 1.5s ease-out forwards;
+}
+
+#ctl00_oCPH1_lblPointTitle::before {
+    display: block;
+    content: "_L_DULFO___";
+    color: #ffffff;
+    font-size: 18pt;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+/* Mantendo sua animação activa */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Container da Foto */
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(1) > div:nth-child(2) > table > tbody > tr > td:nth-child(1) > div:nth-child(2) {
+    display: block !important;
+    width: 600px !important;
+    min-width: 600px !important;
+    height: auto !important;
+    margin: 20px auto !important;
+    text-align: left !important;
+    overflow: visible !important;
+}
+
+/* FOTO DE PERFIL */
+#ctl00_oCPH1_imgPicture {
+    display: block !important;
+    width: 600px !important;
+    height: 600px !important;
+    min-width: 600px !important;
+    max-width: 600px !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+}
+
+/* Status Online */
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(1) > div:nth-child(2) > table > tbody > tr > td:nth-child(1) > div:nth-child(3) {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto !important;
+}
+
+/* Ajustes da Célula 2 */
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(1) > div:nth-child(2) > table > tbody > tr > td:nth-child(2) {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 760px !important;
+    margin: 30px auto;
+    padding: 20px !important;
+    text-align: center;
+    border: 1px solid #fff !important;
+    box-shadow: 5px 5px blue, 10px 10px #efff00, 15px 15px green !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#ctl00_oCPH1_lblQuote {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 100% !important;
+    height: auto;
+    margin: 20px auto;
+    text-align: left !important;
+}
+
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(1) > div:nth-child(2) > table > tbody > tr > td:nth-child(2) > div:nth-child(2),
+#ctl00_oCPH1_lblQuote > a > div {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto !important;
+}
+
+#ctl00_oCPH1_pnlViewPics > div > a {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    margin: 20px auto;
+    border-radius: 0 !important;
+    font-size: 10px !important;
+}
+
+/* Parte - 2/Centro de Mensagens */
+/* BEGIN RIGHT SIDE TOP */
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(2) {
+    display: block !important;
+    width: 840px !important;
+    padding: 0px 5px 0px 5px !important;
+    box-sizing: border-box;
+}
+
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(2) > div:nth-child(2) > table {
+    display: flex !important;
+    justify-content: center;
+    width: 800px !important;
+    height: auto;
+    margin: 20px auto !important;
+    padding: 10px;
+}
+
+#MSCodesFixer > tbody > tr > td > table > tbody:nth-child(1) > tr > td:nth-child(2) > div:nth-child(2) > table > tbody {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    width: 760px !important;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #fff !important;
+    box-shadow: 5px 5px blue, 10px 10px #efff00, 15px 15px green !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Parte - 3/Informações Gerais, Coisas Sexys e Presentes */
+/* BEGIN LEFT COLUMN */
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(1) {
+    display: block !important;
+    width: 840px !important;
+    padding: 0px 5px 0px 5px !important;
+    box-sizing: border-box;
+}
+
+/* --- Informações Gerais --- */
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(1) > div:nth-child(2) > table {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 800px !important;
+    height: auto;
+    margin: 20px auto !important;
+    padding: 10px;
+}
+
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(1) > div:nth-child(2) > table > tbody {
+    display: inline-block !important;
+    width: 100% !important;
+    max-width: 760px !important;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #fff !important;
+    box-shadow: 5px 5px blue, 10px 10px #efff00, 15px 15px green !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+} 
+
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(1) > div:nth-child(2) > table > tbody > tr:nth-child(1) > td:nth-child(1) {
+    width: 25% !important;
+}
+
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(1) > div:nth-child(2) > table > tbody > tr:nth-child(1) > td:nth-child(2) {
+    width: 75% !important;
+}
+
+/* --- Coisas Sexys --- */
+#ctl00_oCPH1_pnlSexyStuff > div:nth-child(2) > table {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 800px !important;
+    height: auto;
+    margin: 20px auto !important;
+    padding: 10px;
+}
+
+#ctl00_oCPH1_pnlSexyStuff > div:nth-child(2) > table > tbody {
+    display: inline-block !important;
+    width: 100% !important;
+    max-width: 760px;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #fff !important;
+    box-shadow: 5px 5px blue, 10px 10px #efff00, 15px 15px green !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#ctl00_oCPH1_pnlSexyStuff > div:nth-child(2) > table > tbody > tr:nth-child(1) > td:nth-child(1) {
+    width: 25% !important;
+}
+
+#ctl00_oCPH1_pnlSexyStuff > div:nth-child(2) > table > tbody > tr:nth-child(1) > td:nth-child(2) {
+    width: 75% !important;
+}
+
+/* --- Presentes --- */
+#ID_WebGifts {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 800px !important;
+    height: auto;
+    margin: 20px auto !important;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Parte - 4/Resumo e Mais Sobre */
+/* BEGIN RIGHT COLUMN */
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(2) {
+    display: block !important;
+    width: 840px !important;
+    padding: 0px 5px 0px 5px !important;
+    box-sizing: border-box;
+}
+/* --- Resumo de --- */
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(2) > div:nth-child(2) > table {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 800px !important;
+    height: auto;
+    margin: 20px auto !important;
+    padding: 10px;
+}
+
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(2) > div:nth-child(2) > table > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 760px !important;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #fff !important;
+    box-shadow: 5px 5px blue, 10px 10px #efff00, 15px 15px green !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* --- Mais Sobre --- */
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(2) > div:nth-child(4) > table {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 800px !important;
+    height: auto;
+    margin: 20px auto !important;
+    padding: 10px;
+}
+
+#ctl00_oCPH1_tbDetailsSection > tr > td:nth-child(2) > div:nth-child(4) > table > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    width: 760px !important;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+    /* text-align: center; */
+    border: 1px solid #fff !important;
+    box-shadow: 5px 5px blue, 10px 10px #efff00, 15px 15px green !important;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Parte - 5/Amigos */
+/* FRIENDS CENTER */
+#ctl00_oCPH1_tbFriendsSection > tr:nth-child(1) > td {
+    padding: 0px 5px 0px 5px !important;
+}
+
+/* Parte - 6/Comentários */
+/* COMMENTS */
+#ctl00_oCPH1_tbCommentsSection > tr:nth-child(1) > td {
+    padding: 0px 5px 0px 5px !important;
+}
